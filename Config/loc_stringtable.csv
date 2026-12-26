@@ -1,0 +1,432 @@
+Key;Ru;En;De;Be;Es
+
+
+
+
+
+//---=====--- Базовый UI ---=====---//
+Menu_Play;Одиночная Игра;SINGLEPLAYER;EINZELSPIELER;Прыватная гульня;UN JUGADOR
+Menu_Multiplayer;Совместная Игра;COOPERATIVE;MEHRSPIELER;Сумесная Гульня;COOPERATIVO
+Menu_Options;Настройки;OPTIONS;OPTIONEN;Налады;OPCIONES
+Menu_Extras;Дополнительно;EXTRAS;EXTRAS;Дадаткова;EXTRAS
+Menu_Quit;Выйти;QUIT;BEENDEN;Выйсці;SALIR
+Menu_Back;Назад;BACK;ZURÜCK;Назад;VOLVER
+Menu_Done;Готово;DONE;FERTIG;Гатова;HECHO
+Menu_Editor;Редактор карт;MAP EDITOR;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+
+
+// UI Одиночной игры
+Play_Continue;Продолжить Игру;CONTINUE GAME;SPIEL FORTSETZEN;Працягнуць Гульню;CONTINUAR PARTIDA
+Play_New;Новая Игра;NEW GAME;NEUES SPIEL;Новая Гульня;NUEVO JUEGO
+Play_Load;Загрузить Игру;LOAD GAME;SPIEL LADEN;Загрузіць Гульню;CARGAR PARTIDA
+Play_Challenge;Испытания;CHALLENGES;HERAUSFORDERUNGS;Рэжым Выпрабаванні;MODO DESAFIO #esupdate
+Play_Custom;Пользовательский Режим;CUSTOM;ANGEPASST;Карыстацкі Рэжым;CUSTOMIZADO
+Play_Chapters;Главы;CHAPTERS;DE NOT TRANSLATED;Главы;ES NOT TRANSLATED
+
+
+// UI Совместной игры
+Coop_StandardCoop;Обычный Совместный Режим;STANDARD CO-OP;STANDARD CO-OP;Звычайны Сумесны Рэжым;COOPERATIVO ESTANDAR
+Coop_ChallengeCoop;Совместные Испытания;CHALLENGES CO-OP;HERAUSFORDERUNGS CO-OP;Сумесны Рэжым Выпрабаванняў #beupdate;MODO DESAFIO COOPERATIVO #esupdate
+Coop_CustomCoop;Пользовательский Совместный Режим;CUSTOM MODE CO-OP;ANGEPASSTER CO-OP;Карыстацкі Сумесны Рэжым;CUSTOMIZADO COOPERATIVO
+Coop_SandboxCoop;Совместная Песочница;SANDBOX CO-OP;SANDBOX CO-OP;Сумесная Пясочніца;SANDBOX COOPERATIVO
+Coop_ExitTitle;Выйти в Главное Меню?;Exit To Main Menu?;Schließen und zum Hauptmenü?;Выйсці ў Галоўнае Меню;Salir al menu?
+Coop_ExitText;Если вы присоединились к лобби, вы автоматически будете выгнаны из него если выйдите. Вы уверены, что хотите выйти?;If you have joined the lobby, you will be automatically kicked out of it if you confirm. Are you sure you would like to exit?;Wenn du einer Lobby beigetreten bist, wirst du automatisch herausgeworfen, wenn du bestästigst. Bist du sicher, dass du verlassen willst?;Калі вы далучыліся да лобі, вы аўтаматычна будзеце выгнаны з яго калі выйдзіце. Вы ўпэўненыя, што хочаце выйсці?;Si te has unido al lobby, serás expulsado automáticamente si confirmas. ¿Estás seguro de que deseas salir?
+
+
+// UI Настройки
+Options_Audio;Звук;AUDIO;AUDIO;Гук;AUDIO
+Options_Video;Графика;VIDEO;VIDEO;Графіка;VIDEO
+Options_Controls;Управление;CONTROLS;TASTENBELEGUNG;Клавіятура/мыш;CONTROLES
+Options_Customization;Кастомизация;CUSTOMIZATION;ANPASSUNG;Кастамізацыя;PERSONALIZACIÓN
+
+
+// UI Аудио
+
+Audio_MasterVolume;Общая громкость;Master Volume;Gesamtlautstärke;Агульная гучнасць;Volumen general
+Audio_Music;Музыка;Music;Musik;Музыка;Musica
+Audio_SFX;Эффекты;Effects;Effekte;Эфекты;Effectos
+Audio_Dialogue;Диалоги;Dialogue;Dialog;Дыялогі;Dialogo
+Audio_UI;Интерфейс;Interface;Interface;Інтэрфейс;Interfaces
+Audio_Input;Устройство Ввода;Microphone;Mikrofon;Прылада Уводу;Micrófono
+Audio_Output;Устройство Вывода;Output;Output;Прылада Вываду;Producción
+
+
+// UI Видеонастроек/Графики
+
+Video_AspectRatio;Формат;Aspect Ratio;Seitenverhältnis;Фармат;Campo de visión
+Video_DisplayMode;Режим отображения;Display Mode;Anzeigemodus;Рэжым паказу;Modo ventana
+Video_Resolution;Разрешение;Resolution;Auflösung;Разряшэнне;Resolución
+Video_ResolutionScale;Масштаб 3D;3D Scale;3D Rahmen;Масштаб 3D;Escalado 3D
+Video_Quality;Модели/Текстуры;Model/Texture Quality;Texturenqualität;Мадэлі/Тэкстуры;Calidad de texturas
+Video_MaxFPS;Ограничение FPS;FPS Limit;FPS Limit;Абмежаванне FPS;FPS;Limite de FPS
+Video_Vsync;Вертикальная Синхронизация;V-Sync;V-Sync;Вертыкальная Сінхранізацыя;V-Sync;V-Sync
+Video_Filter;Фильтрация;Filtering Mode;Filter Modus;Фільтрацыя;Modo de filtrado
+Video_AntiAliasing;Режим сглаживания;Anti-Aliasing Mode;Anti-Aliasing Modus;Рэжым згладжвання;Anti-Aliasing
+Video_Effect;Детализация эффектов;Effect Detail;Effektdetails;Дэталізацыя эфектаў;Detalle de efectos
+Video_Shader;Шейдеры;Shader Detail;Shaderdetails;Шэйдэры;Detalle de shaders
+Video_Apply;Применить;APPLY;ÜBERNEHMEN;Прымяніць;APLICAR
+Video_Reset;Сброс;USE DEFAULTS;STANDARD;Скід;Usar pre
+Video_DM_Fullscreen;Полноэкранный;FULLSCREEN;DE NOT TRANSLATED;Поўнаэкранны;PANTALLA COMPLETA
+Video_DM_WindowedFullscreen;Без рамок;BORDERLESS;DE NOT TRANSLATED;Без рамак;SIN BORDES
+Video_DM_Windowed;Оконный;WINDOWED;DE NOT TRANSLATED;Аконны;MODO VENTANA
+Video_UCTitle;Подождите-ка !;Wait a second !;DE NOT TRANSLATED;Пачакайце!;¡Espera un segundo!
+Video_UCDesc;У вас имеются несохраннёные изменения;You have unsaved changes;DE NOT TRANSLATED;У вас ёсць незахаваныя змены;Tienes cambios sin guardar
+Video_UCConfirm;Продолжить;Continue;DE NOT TRANSLATED;Працягнуць;Continuar
+Video_UCBack;Вернуться;Back;DE NOT TRANSLATED;Вярнуцца;Volver
+Graphics_Q_UltraLow;ГЛэДОШка;GLaDOPotato;GLaDOPotato;ГЛэДАШка;Papa de GLaDO
+Graphics_Q_Low;Низкие;Low;Niedrig;Нізкія;Bajo
+Graphics_Q_Medium;Средние;Medium;Mittel;Сярэдне;Medio
+Graphics_Q_High;Высокие;High;Hoch;Высокія;Alto
+Graphics_Q_Ultra;Ультра;Ultra;Ultra;Ультра;Ultra
+Graphics_S_Ultralow;Ничего :(;Nothing :(;Nichts :(;Нічога :(;Nada
+Graphics_S_Low;Низкие;Low;Niedrig;Нізкія;Bajo
+Graphics_S_Medium;Средние;Medium;Mittel;Сярэднія;Medio
+Graphics_S_High;Высокие;High;Hoch;Высокія;Alto
+Graphics_S_Ultra;Пока Комп!;Bye PC!;Zerstörer;Пака Комп;Tu pc teme
+Graphics_AA_UltraLow;No AA;No AA;Kein AA;No AA;No AA
+Graphics_AA_Low;2x;2x;2x;2x;2x
+Graphics_AA_Medium;4x;4x;4x;4x;4x
+Graphics_AA_High;8x;8x;8x;8x;8x
+Graphics_AA_Ultra;Зря . . .;damn . . .;verrückt...;Зря...;Maldición...
+
+
+// UI Управления
+
+Controls_Editkey;Изменить кнопку;EDIT KEY;Tastenbelegung ändern;Змяніць кнопку;EDITAR CODIGO
+Controls_Clearkey;Сброс кнопки;CLEAR KEY;Tastenbeledung entfernen;Скід кнопкі;QUITAR CODIGO
+Controls_Reset;Использовать стандартные настройки;USE DEFAULTS;STANDARD;Стандартныя наладкі;USAR PREESTABLECIDOS:ESTANDAR
+Controls_Forward;Вперёд;Forward;Vorwärts;Уперад;Prosiga
+Controls_Backward;Назад;Backward;Rückwärts;Назад;Vuelve
+Controls_Left;Шаг влево;Left;Links;Крок налева;Izquierda
+Controls_Right;Шаг вправо;Right;Rechts;Крок направа;Derecha
+Controls_Jump;Прыгнуть;Jump;Springen;Скокнуць;Saltar
+Controls_Crouch;Присесть;Crouch;Kriechen;Прысесці;agacharse
+Controls_Run;Бег;Run;Rennen;Бег;Correr
+Controls_Use;Использовать;Interact;Interagieren;Выкарыстоўваць;Interactuar
+Controls_Rotate;Повернуть;Rotate;Drehen;Павярнуць;Rotar
+Controls_Throw;Бросить;Throw;Werfen;Кінуць;Tirar
+Controls_Research;Изучить;Research;Recherchieren;Ізучыць;Rebuscar
+Controls_Scale;Масштабировать;Scale;Skalieren;Маштабаваць;Escalar
+Controls_SpecialFunction;Особая функция;Use a special function;Besondere Funktion benutzen;Выкарыстоўваць асаблівую функцыю;Función especial
+Controls_Zoom;Приблизить;Zoom;Zoomen;Наблізіць;zoom
+Controls_CallBackPing;Обратная связь;Callback Ping;Rückruf-ping;Зваротная сувязь;Callback Ping
+Controls_Communicate;Меню общения;Communication Menu;Kommunikations Menü;Меню зносін;Menu de comunicación
+Controls_Gesture;Меню жестов;Gesture Menu;Gesten Menü;Меню жэстаў;Menu de gestos
+Controls_Chat;Чат;Chat;Chat;Чат;Chat
+Controls_Flashlight;Фонарик;Flashlight;DE NOT TRANSLATED;Ліхтарык;Linterna
+Controls_C_Movement;Движение;Movement;Bewegungen;Рух;Movimiento
+Controls_C_Interact;Взаимодействия;Interact;Interagieren;Узаемадзеянні;Interactuar
+Controls_C_Other;Другое;Other;DE NOT TRANSLATED;Іншае;Otro
+Controls_Keybinds;Изменить раскладку;Change Keybinds;DE NOT TRANSLATED;Змяніць раскладку;Cambiar teclas
+Controls_ASInvertX;Инвертировать перчатку X;Solver-Hand Invert X;DE NOT TRANSLATED;Інвертаваць пальчатку X;Mano Solver Invert X
+Controls_ASInvertY;Инвертировать перчатку Y;Solver-Hand Invert Y;DE NOT TRANSLATED;Інвертаваць пальчатку Y;Mano Solver Invert Y
+Controls_ASSpeed;Скорость телекинеза (AS);Telekinesis Speed (AS);DE NOT TRANSLATED;Хуткасць тэлекінезу (AS);Velocidad de Telekinesis
+Controls_MSensitivity;Чувствительность мыши;Mouse Sensitivity;DE NOT TRANSLATED;Адчувальнасць;Sensibilidad de mouse
+Controls_on;Включить;Enabled;DE NOT TRANSLATED;Уключыць;Habilitado
+Controls_off;Выключить;Disabled;DE NOT TRANSLATED;Выключыць;Deshbilitado
+
+
+// UI Кастомизация
+
+Custom_AbsoluteSolver;Сверх-Вычислитель;Absolute Solver;Absolute Solver;Звыш-Вылічальнік;Absolute Solver
+Custom_UserInterface;Интерфейс;Interface;Interface;Інтэрфейс;Interfaz
+
+
+// UI Extras меню
+
+Extras_Socials;Наши соц-сети;Socials;DE NOT TRANSLATED;Нашы сац-сеці;Redes sociales
+Extras_Development;Закулисы разработки;Backscene;DE NOT TRANSLATED;Нашы сац-сеці;Escena anterior
+Extras_Credits;Благодарности;Credits;DE NOT TRANSLATED;Асаблівыя падзякі;Créditos
+Extras_CutContent;Вырезанный контент;CUT CONTENT;Entfernter Inhalt;Выразаны кантэнт;CONTENIDO CORTADO
+
+
+// UI Паузы
+
+Pause_Play;Вернуться в игру;RETURN TO GAME;ZURÜCK ZUM SPIEL;Вярнуцца ў гульню;VOLVER AL JUEGO
+Pause_Save;Сохранить игру;SAVE GAME;SPIELSTAND SPEICHERN;Захаваць гульню;GUARDAR JUEGO
+Pause_Load;Загрузить игру;LOAD LAST GAME;LETZTEN SPIELSTAND LADEN;Загрузіць гульню;ULTIMO JUEGO CARGADO
+Pause_Options;Настройки;OPTIONS;OPTIONEN;Налады;OPCIONES
+Pause_Exit;В Главное Меню;BACK TO MENU;BEENDEN UND ZUM HAUPTMENÜ;У Галоўнае меню;Salir al menú
+Pause_ExitTitle;Выйти В Главное Меню?;Exit To Main Menu?;Hauptmenü beenden?;Выйсці ў Галоўнае Меню?;Salir al menú principal?
+Pause_ExitText;Весь несохраненный прогресс будет утерян.;Any unsaved progress will be lost.;Jeder ungespeicherte Fortschritt geht verloren.;Увесь незахаваны прагрэс будзе страчаны.;Todo progreso no guardado se perdera
+Pause_Restart;Перезапуск;Restart;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+
+
+// UI Прочее
+
+AlphaEnd_Title;Конец Бета-версии;Beta Version End;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+AlphaEnd_Text;Бета версия намного более сырая чем мы изначально предполагали, это связано с многими факторами, включая выгорание и разлад команды, тем не менее, мы рады что дошли до беты !/n/nОставляйте ваш фидбек и следите за новостями обновлений !;Beta version is much more raw then we expected, was it due burnout or team disunion, anyway, we are happy to announce we reached beta !/n/nLeave your feedback and stay tuned for updates !;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+alpha_play;Играть;PLAY;SPIELEN;Гуляць;JUGAR
+alpha_tutorial;Туториал;TUTORIAL;DE NOT TRANSLATED;Тутарыял;TUTORIAL
+Disclaimer_Title;ДИСКЛЕЙМЕР;DISCLAIMER;DISCLAIMER;ДЫСКЛЕЙМЕР;DISCLAIMER
+Disclaimer_Text;Portal: Solver находится в стадии Бета-версии. /nЭто означает, что игра находится на ранних этапах разработки, где реализованы базовые механики и концепции, но множество элементов ещё требует доработки и оптимизации. /n/nБета-версия предназначена исключительно для энтузиастов, готовых оценить концепцию и предоставить конструктивную критику. (Кроме Уитли и Джей)/nВаш фидбек будет очень важен в дальнейшем развитии нашего небольшого эксперемента! Приятной игры :);Portal: Solver is in the Beta stage./nThis means that the game is in the early stages of development, where basic mechanics and concepts have been implemented, but many elements still require refinement and optimization./n/nPlease note that the Beta version is intended exclusively for enthusiasts who are willing to evaluate the concept and provide constructive criticism. (Except Wheatley's and J)/nYour feedback will be very important for the further development of our little experiment! Enjoy the game! :);Portal: Solver befindet sich noch immer in der Alpha Phase. Das bedeuted, dass das Spiel immer noch in den ersten Phasen der Entwicklung steckt, in der die grundlegenden Mechaniken und Konzepte hinzugefügt werden und viele Elemente noch optimiert werden müssen. Bitte beachten Sie, dass die Alpha Version nur für absolute "Simps" gedacht ist, die auch konstruktive Kritik und Bewertung des Konzept beisteuern können. (Außer Wheatley's und J). Dein Feedback wird sehr wichtig sein, für die weitere Entwicklung unserer kleinen Experiments. Viel Spaß beim Spielen;Portal: Solver знаходзіцца ў стадыі Альфа-версіі. /nГэта азначае, што гульня знаходзіцца на ранніх этапах распрацоўкі, дзе рэалізаваны базавыя механікі і канцэпцыі, але мноства элементаў яшчэ патрабуе дапрацоўкі і аптымізацыі. /n/nАльфа-версія прызначаная выключна для энтузіястаў, гатовых ацаніць канцэпцыю і падаць канструктыўную крытыку. (Акрамя Ўітлі і Джэй)/nВаш фідбэк будзе вельмі важны ў далейшым развіцці нашага невялікага эксперыменту! Прыемнай гульні:);Portal: Solver está en estado alpha. Esto significa que está en etapas tempranas de desarrollo, donde las mecánicas básicas han sido implementadas, pero algunos elementos aún requieren refinarse y optimizarse. Tengan en cuenta que la versión alpha está dirigida a entusiastas que están dispuestos a evaluar el concepto y aportar al proyecto con sus críticas constructivas (excepciones: Wheatley y J). ¡Sus comentarios serán muy importantes para el desarrollo futuro de nuestro pequeño experimento! ¡Disfruta del juego!
+Disclaimer_Close;Закрыть;CLOSE;Schließen;Закрыць;Cerrar
+Challenges_LeaderBoard;Таблица Рекордов;LEADERBOARD;DE NOT TRANSLATED;Табліца Рэкордаў;ES NOT TRANSLATED
+Challenges_ResultT;Поздравляем!;Congratulations!;DE NOT TRANSLATED;Віншуем!;ES NOT TRANSLATED
+Challenges_Result;Пройдено за:;Your result is:;DE NOT TRANSLATED;Пройдзена за:;ES NOT TRANSLATED
+Quit_ConfirmTitle;Portal: Solver;Portal: Solver;Portal: Solver;Portal: Solver;Solver;Portal
+Quit_ConfirmText;Вы уверены, что хотите выйти из игры?;Are you sure you want to quit?;Bist du sicher das du beenden willst?;Вы ўпэўненыя, што хочаце выйсці з гульні?;¿Estas seguro que quieres salir?
+Quit_ConfirmButton;Выход;QUIT;BEENNDEN;Выхад;QUITAR
+Quit_DeclineButton;Отмена;Cancel;Abbrechen;Адмена;Cancelar
+
+
+
+
+
+//--===-- Главы/Уровни (Альфа) --===--//
+
+LS_Chapter0;Туториал;Tutorial;DE NOT TRANSLATED;Тутарыял;Tutorial
+LS_Chapter1;Глава 1;Chapter 1;DE NOT TRANSLATED;Глава 1;Capítulo 1
+LS_Chapter2;Глава 2;Chapter 2;DE NOT TRANSLATED;Глава 2;Capítulo 2
+LS_Chapter3;Глава 3;Chapter 3;DE NOT TRANSLATED;Глава 3;Capítulo 3
+LS_Chapter4;Глава 4;Chapter 4;DE NOT TRANSLATED;Глава 4;Capítulo 4
+LS_Chapter5;Глава 5;Chapter 5;DE NOT TRANSLATED;Глава 5;Capítulo 5
+LS_Chapter6;Глава 6;Chapter 6;DE NOT TRANSLATED;Глава 6;Capítulo 6
+sp_tutorial;Туториал;TUTORIAL;DE NOT TRANSLATED;Тутарыял;TUTORIAL
+sp_tutorial_title;Туториал;Tutorial;DE NOT TRANSLATED;Тутарыял;Tutorial
+sp_tutorial_desc;Ознакомиться с базовыми механиками игры;Introduce to game basic mechanics;DE NOT TRANSLATED;Азнаёміцца ​​з базавымі механікамі гульні;Introducete a las mecanicas basicas
+sp_alp1;Вводный Тест;BEGINNER TEST;ERSTER TEST;Уступны Тэст;PRINCIPIANTE
+sp_alp1_title;Вводный Тест;Beginner Test;DE NOT TRANSLATED;Уступны Тэст;Prueba de principiante
+sp_alp1_desc;Ваше первое испытание;Your first test challenge;DE NOT TRANSLATED;Ваша першае выпрабаванне;Tu primer prueba de desafio
+sp_alp2;Эра решений;NEW SOLVING ERA;DE NOT TRANSLATED;Эра рашэнняў;NUEVA ERA
+sp_alp2_title;Новая эра решений;New Era of Solving;DE NOT TRANSLATED;Новая эра рашэнняў;Nueva solución era
+sp_alp2_desc;Готовьтесь решать как никогда ранее;Solve like never before;DE NOT TRANSLATED;Рыхтуйцеся вырашаць як ніколі раней;Resuelve como nunca antes
+sp_alp3;Солвер кнопки;SOLVER BUTTONS;DE NOT TRANSLATED;Солвер кнопкі;SOLVER BOTONES
+sp_alp3_title;Солвер кнопки;Solver buttons;DE NOT TRANSLATED;Солвер кнопкі;Botones del solver
+sp_alp3_desc;Новый подход к решениям!;New way to solve!;DE NOT TRANSLATED;Новы падыход да рашэнняў!;Nueva manera para resolver!
+sp_alp4;Обратная связь;CALLBACK PING;DE NOT TRANSLATED;Зваротная сувязь;CALLBACK PING
+sp_alp4_title;Обратная связь;Callback Ping;DE NOT TRANSLATED;Зваротная сувязь;Callback Ping
+sp_alp4_desc;Служит вам как третье око, но только лучше;Just like a third eye, but better;DE NOT TRANSLATED;Служыць вам як трэцяе вока, але толькі лепш;Como un tercer ojo, pero mejor
+sp_alp5;Время раздумий;THINKING TIME;DE NOT TRANSLATED;Час роздумаў;HORA DE PENSARz
+sp_alp5_title;Время раздумий;Thinking time;DE NOT TRANSLATED;Час роздумаў;Hora de pensar
+sp_alp5_desc;Испытательная камера сама себя не решит;Test chamber will not solve itself;DE NOT TRANSLATED;Выпрабавальная камера сама сябе не вырашыць;La sala no se resolvera sola
+sp_alp6;Воздушный танец;AIR DANCE;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+sp_alp6_title;Танец в воздухе;Air dance;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+sp_alp6_desc;Мы нарушаем... Или мы подчиняем физику?;Are we breaking... Or we conquer physics?;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+csp_alp1;Забег на время;SPEEDRUN;DE NOT TRANSLATED;Забег на час;ES NOT TRANSLATED
+csp_alp1_title;Забег на время;Speedrun  ;DE NOT TRANSLATED;Забег на час;ES NOT TRANSLATED
+csp_alp1_desc;Пройдите все главы на время;Complete all chapters with timer;DE NOT TRANSLATED;Прайдзіце усе раздзелы на час;ES NOT TRANSLATED
+csp_alp2;Проводка;ELECTRO-TROUBLE;DE NOT TRANSLATED;Праводка;ES NOT TRANSLATED
+csp_alp2_title;Электро-Проблемы;Electro-Troubles;DE NOT TRANSLATED;Электра-Праблемы;ES NOT TRANSLATED
+csp_alp2_desc;Некоторые элементы не работают или неисправные.;Some elements are not working or having malfunction;DE NOT TRANSLATED;Некаторыя элементы не працуюць ці няспраўныя;ES NOT TRANSLATED
+
+sp_beta1;Сверх Решения;ABSOLUTE SOLVING;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta1_title;Сверх Решения;Absolute Solving;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta1_desc;Решаем задачи абсолютно новым способом.;Absolutely new way to solve puzzles.;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta2;Зеркально;MIRRORING;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta2_title;Зеркально;Mirroring;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta2_desc;Угол падения равен углу отражения.;The angle of incidence equals the angle of reflection.;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta3;Лазеромания;LASERMANIA;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta3_title;Лазеромания;Laser-Mania;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta3_desc;Лазеры, лазеры и ещё раз. Лазеры!;Lasers, lasers and again. Lasers!;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta4;Головоломка;MIND BREAKING;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta4_title;Головоломка;Mind-Breaking;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+sp_beta4_desc;Физика, солвер и смекалка.;Physics, solver and craftiness.;DE NOT TRANSLATED;BE NOT TRANSlATED;ES NOT TRANSLATED
+
+
+
+
+
+// --====-- Подсказки --====-- //
+
+Hint_Title;Подсказка;Hint;DE NOT TRANSLATED;Падказка;Pista
+Hint_TripleDots;...;...;...;...;...
+Hint_Tutorial;Обучение;TUTORIAL;DE NOT TRANSLATED;Тутарыял;ES NOT TRANSLATED
+Hint_TUh;Эм...;Uh...;DE NOT TRANSLATED;Ээ...;ES NOT TRANSLATED
+Hint_TWaitwhat;Так...;Wait what.;DE NOT TRANSLATED;Пагодзь;ES NOT TRANSLATED
+Hint_TSolverHandPickup;Добро пожаловать в туториал! Начнём с основы./nНажмите [Controls_SolverGun_Use], чтобы подобрать Solver Hand.;Welcome to the tutorial! Let's start from the basic./nPress [Controls_SolverGun_Use], to pickup the Solver Hand.;DE NOT TRANSLATED;Сардэчна запрашаем у тутарыял! Пачнём з асновы./nНацісніце [Controls_SolverGun_Use], каб падабраць Solver Hand.;ES NOT TRANSLATED
+Hint_TPickUpObject;Теперь, давай подберём кубик и пройдём наверх./nНаведись на приземлившийся кубик и нажми [Controls_SolverGun_Use];Now, let's take cube with us and procced to exit./nAim your cursor on landed cube and press [Controls_SolverGun_Use];DE NOT TRANSLATED;Цяпер, давай падбяром кубік і пройдзем наверх./nНавядзіся на прызямліўся кубік і націсні [Controls_SolverGun_Use];ES NOT TRANSLATED
+Hint_TPlaceCube1;Наведи куб над кнопкой и отпусти его, нажав [Controls_SolverGun_Use];Move cube above button and release it, by pressing [Controls_SolverGun_Use];DE NOT TRANSLATED;Навядзі куб над кнопкай і адпусці яго, націснуўшы [Controls_SolverGun_Use];ES NOT TRANSLATED
+Hint_TPedestalUse;Теперь, научимся использовать куб преломления подавленности, или-же лазерный куб./nДля начала нужно активировать раздатчик, активировав кнопку на пьедестале слева от тебя;Now, let's learn how to use discouragement redirection cube. or laser cube in simple terms./nFirst, we gotta activate dropper by pressing button on pedestal to the left of yours.;DE NOT TRANSLATED;Зараз, навучымся выкарыстоўваць куб праламлення прыгнечанасці, ці-жа лазерны куб./nДля пачатку трэба актываваць раздатчык, актываваўшы кнопку на пастаменце злева ад цябе;ES NOT TRANSLATED
+Hint_TLaserCubePickedup;Отлично, куб на свободе./nТеперь, подбери куб и поднеси под лазер;Great./nNow, pickup the cube move it to the laser;DE NOT TRANSLATED;Выдатна, куб на волі./nЦяпер, падбяры куб і паднясі пад лазер;ES NOT TRANSLATED
+Hint_TLaserCubeRotate;Теперь куб преломляет лазер в нужном направлении с помощью линзы./nЗажми [Controls_SolverGun_Rotate] и вращай, чтобы задать направлению кубу;Now cube reflects laser in required direction by lens./nHold [Controls_SolverGun_Rotate] and rotate to change direction of reflected laser;DE NOT TRANSLATED;Цяпер куб пераламляе лазер у патрэбным кірунку з дапамогай лінзы./nЗацісні [Controls_SolverGun_Rotate] і круці, каб задаць кірунку кубу;ES NOT TRANSLATED
+Hint_TLaserCube2;И так, теперь ЭМИ-ПОЛЕ, которое вредит тебе./nКак можно заметить, приёмник имеет иконку "луны", как и ЭМИ-ПОЛЕ./nЭто означает их беспроводное соединение./nСхему ты знаешь, приступай;So, now we have EMP-FIELD, which kills you./nAs you can notice, receiver has the icon of "moon", same as EMP-FIELD./nIt means their wireless connection./nYou know what to do.;DE NOT TRANSLATED;І так, зараз ЭМІ-ПОЛЕ, якое шкодзіць табе./nЯк можна заўважыць, прымач мае абразок "месяца", як і ЭМІ-ПОЛЕ./nГэта азначае іх бесправадное злучэнне.;ES NOT TRANSLATED
+Hint_TLaserCubeIsland;Хорошо, объекты также можно приближать или отдалять используя колёсико мышки./nТеперь, давай повернём направо и пойдём к спуску вниз, где находятся лестницы.;Alright, you can also pull or push away objects using mouse wheel./nNow, let's turn right and move to the descent down, where stairs are located.;DE NOT TRANSLATED;Добра, аб'екты таксама можна набліжаць або аддаляць выкарыстоўваючы колца мышкі. Цяпер давай павернем направа і пойдзем да спуску ўніз, дзе знаходзяцца лесвіцы.;ES NOT TRANSLATED
+Hint_TLaserCube3;Мы оказались по ту часть острова, где приёмник./nТеперь, нам понадобится забрать куб в текущую секцию./nНаведись на куб и возьми его нажав [Controls_SolverGun_Use],/nлибо, подтяни моментально сочетанием [Shift+Controls_SolverGun_Use];We're now on other side of pre-previous chamber./nNow we need cube from that chamber to current section./nAim at cube and press [Controls_SolverGun_Use],/nor, pull it instantly by pressing [Shift+Controls_SolverGun_Use];DE NOT TRANSLATED;Мы апынуліся па той частцы вострава, дзе прыёмнік./nЦяпер, нам спатрэбіцца забраць куб у бягучую секцыю./nНавядзіся на куб і вазьмі яго націснуўшы [Controls_SolverGun_Use],/nабо, падцягні маментальна спалучэннем [Shift+Controls_SolverGun_Use];ES NOT TRANSLATED
+Hint_TLaserCube4;Лазерным кубам и в целом кубам, не страшны ЭМИ-ПОЛЯ/nА поле анти-экспроприации как раз наоборот, вредит кубам, но не вредит тебе;To laser cubes and cubes in general, EMP-FIELD does absolutely nothing./nBut story different with fizzler-field, it destroys cubes, but doesn't kills you.;DE NOT TRANSLATED;Лазерным кубам і ў цэлым кубам, не страшныя Эмі-ПАЛЯ/поле анты-экспрапрыяцыі як раз наадварот, шкодзіць кубам, але не шкодзіць табе;ES NOT TRANSLATED
+Hint_TFlashlight;Странно, следующей камеры не должно быть здесь./nВ ней даже нет света... Ладно, есть идея./nДержи, фонарик, подбери его на кнопку [Controls_SolverGun_Use]/nДля включения фонарика используй [Controls_Another_Flashlight];That's... strange, next chamber shouldn't be here./nIt doesn't even have a lighting... ookay, I have an idea./nThere, flashlight, pick it up by pressing [Controls_SolverGun_Use]/nTo enable the flashlight press [Controls_Another_Flashlight];DE NOT TRANSLATED;Знайдзі ў цемры актыватар раздатчыка, каб атрымаць лазерны куб і пераламаць лазер для ўзняцця лесвіц і далейшага праходжання.;ES NOT TRANSLATED
+Hint_TDropper;Найди в темноте активатор раздатчика, чтобы получить лазерный куб и преломить лазер для поднятия лестниц и дальнейшего прохождения.;Find to what connected dropper in the darkness and activate it to get access to the laser cube and reflect laser to lift stairs and further solving the chamber.
+Hint_TFreedom;Окей, теперь я точно уверен, что что-то с этой полосой испытаний не так./nВ следующей камере даже присутствует ранний ASHFRMD v.2.0, который уже не эксплуатируется./nЗнаешь, есть идея. Поставь куб на кнопку.;Alright, now i'm sure something is wrong with this strip./nIn next chamber there's even a early ASHFRMD v.2.0, which is out of use a long ago already./nYou know what, I have an idea. Put cube on button.;DE NOT TRANSLATED;Окей, зараз я сапраўды ўпэўнены, што нешта з гэтай паласой выпрабаванняў не так./nУ наступнай камеры нават прысутнічае ранні ASHFRMD v.2.0, які ўжо не эксплуатуецца./nВедаеш, ёсць ідэя. Пастаў куб на кнопку.;ES NOT TRANSLATED
+Hint_TWayOutTitle;Свобода!;Freedom!;DE NOT TRANSLATED;ВОЛЯ!;ES NOT TRANSLATED
+Hint_TWayOut;Предоставляю тебе билет быстрым рейсом прямиком в последнее испытание!;Just got ya a fast travel ticket right to the last chamber!;DE NOT TRANSLATED;Даю табе білет хуткім рэйсам наўпрост у апошняе выпрабаванне!;ES NOT TRANSLATED
+Hint_TCubeBypassTitle;Неа.;Nuh-uh.;DE NOT TRANSLATED;Не.;ES NOT TRANSLATED
+Hint_TCubeBypass;Этот куб не может покинуть пределы этой камеры./nИ точка.;This cube cannot leave this chamber./nPeriod.;DE NOT TRANSLATED;Гэты куб не можа пакінуць межы гэтай камеры./nІ кропка.;ES NOT TRANSLATED
+Hint_TBackrooms;Добро пожаловать за кулисы испытательных камер, ты конечно не должен находиться здесь/n(не сообщай, что я вывел тебя за пределы камер)/nНо это единственный способ добраться куда надо, на данный момент;Welcome to backrooms of testing chambers.;DE NOT TRANSLATED;Сардэчна запрашаем за кулісы выпрабавальных камер, ты вядома не павінен знаходзіцца тут/n(не паведамляй, што я вывеў цябе за межы камер)/nАле гэта адзіны спосаб дабрацца куды трэба, на дадзены момант;ES NOT TRANSLATED
+Hint_TView;Можешь полюбоваться видами, я буду ждать тебя по ту сторону./nКак закончишь, ступай на панель веры и постарайся не двигаться, да-бы не сбиться с курса и не улететь в пропасть.;You can take a look at the lovely view at now, I will wait you on other side./nWhen you done, step on the faith plate and try not to move, so you wouldn't lose trajectory and fall in abyss;DE NOT TRANSLATED;Можаш палюбавацца відамі, я буду чакаць цябе па той бок. Як скончыш, ідзі на панэль веры і пастарайся не рухацца, каб не збіцца з курсу і не паляцець у прорву.;ES NOT TRANSLATED
+Hint_TBackToWork;С прибытием, следующая испытательная камера - Последняя... В твоём обучении конечно-же./nПройди её самостоятельно, и можешь считать себя квалифицированным сотрудником./nУдачи тебе!;Greetings once again, next test chamber - Is the last... chamber in your tutorial of course./nSolve it by yourself, and you can count yourself as qualified employee./nGood luck!;DE NOT TRANSLATED;З прыбыццём, наступная выпрабавальная камера - Апошняя... У тваім навучанні вядома-жа./nПрайдзі яе самастойна, і можаш лічыць сябе кваліфікаваным супрацоўнікам./nУдачы табе!;ES NOT TRANSLATED
+
+
+// -= Подсказки (backsupport) =- //
+
+Hint_Movement;Используйте [Controls_Movement_Forward] [Controls_Movement_Left] [Controls_Movement_Backward] [Controls_Movement_Right] для передвижения;Use [Controls_Movement_Forward] [Controls_Movement_Left] [Controls_Movement_Backward] [Controls_Movement_Right] to move around;DE NOT TRANSLATED;Выкарыстоўвайце [Controls_Movement_Forward] [Controls_Movement_Left] [Controls_Movement_Backward] [Controls_Movement_Right] для перамяшчэння;Usa [Controls_Movement_Forward] [Controls_Movement_Left] [Controls_Movement_Backward] [Controls_Movement_Right]para moverte
+Hint_Jump;Используйте [Controls_Movement_Jump], чтобы прыгать;Use [Controls_Movement_Jump] to jump;DE NOT TRANSLATED;Выкарыстоўвайце [Controls_Movement_Jump], каб скакаць;Usa [Controls_Movement_Jump] para saltar
+Hint_Solver;Нажмите [Controls_SolverGun_Use], чтобы подобрать объект;Press [Controls_SolverGun_Use] to grab the object;DE NOT TRANSLATED;Націсніце [Controls_SolverGun_Use], каб падабраць аб'ект;Presiona [Controls_SolverGun_Use] para agarrar objetos
+Hint_Solver2;Крутите колёсико мыши, чтобы отдалять или приближать объект;Use the mouse wheel to zoom in or out on an object;DE NOT TRANSLATED;Круціце колца мышы, каб аддаляць або набліжаць аб'ект;Usa la rueda del mouse para acercar y alejar los objetos
+Hint_Solver3;Ты можешь хватать объекты издалека, благодаря Solver Hand'у. Наведись на объект и нажми [Controls_SolverGun_Use];You can grab objects from a far by Solver Hand. Aim at the object and press [Controls_SolverGun_Use];DE NOT TRANSLATED;Ты можаш схапіць аб'екты здалёку, дзякуючы Solver Hand'а. Наведацца на аб'ект і націсніце [Controls_SolverGun_Use];Puedes agarrar objetos desde lejos con la Mano solver, apunta y presiona [Controls_SolverGun_Use]
+Hint_Solver4;Ты также можешь вращать объекты издалека. Зажми [Controls_SolverGun_Rotate] и двигай мышкой по столу.;You can rotate objects from a far as well. Hold [Controls_SolverGun_Rotate] and move the mouse.;DE NOT TRANSLATED;Ты таксама можаш круціць аб'екты здалёк. Зацісні [Controls_SolverGun_Rotate] і рухай мышкай па стале.;Puedes rotar objetos tanto desde lejos como cerca, manten [Controls_SolverGun_Rotate] y mueve el mouse
+Hint_Rotate;Зажмите [Controls_SolverGun_Rotate] и двигайте мышь, чтобы вращать объект;Hold [Controls_SolverGun_Rotate] and move the mouse to rotate object;DE NOT TRANSLATED;Зацісніце [Controls_SolverGun_Rotate] і круціце мышку, каб круціць аб'ект;Manten [Controls_SolverGun_Rotate] y mueve el mouse para rotar el objeto
+Hint_Throw;Нажмите [Controls_SolverGun_Throw], чтобы бросить объекты;Press [Controls_SolverGun_Throw] to throw the object;DE NOT TRANSLATED;Націсніце [Controls_SolverGun_Throw], каб кінуць аб'екты;Presiona [Controls_SolverGun_Throw] para tirar el objeto
+Hint_Correct;Зажмите [Controls_SolverGun_Special] когда стоите на месте и держите объект в руке, чтобы включить корректирующим режим;Hold [Controls_SolverGun_Special] when you staying in place and holding the object, to enable corrective mode;NOT TRANSLATED;Зацісніце [Controls_SolverGun_Special] калі стаіце на месцы і трымаеце аб'ект у руцэ, каб уключыць які карэктуе рэжым;Manten [Controls_SolverGun_Special] cuando estes en el lugar y sosteniendo un objeto para activar el modo de correción
+Hint_Crouch;Зажмите [Controls_Movement_Crouch], чтобы присесть;Hold [Controls_Movement_Crouch] to crouch;DE NOT TRANSLATED;Зацісніце [Controls_Movement_Crouch], каб прысесці;Manten [Controls_Movement_Crouch] para agacharte
+Hint_Run;Зажмите [Shift], чтобы бежать;Hold [Shift] to run;DE NOT TRANSLATED;Зацісніце [Shift], каб бегчы;Maten [Shift] para correr
+Hint_SpecialFunction;Зажмите [Controls_SolverGun_Special], чтобы бежать;Hold [Controls_SolverGun_Special] to run;DE NOT TRANSLATED;Зацісніце [Controls_SolverGun_Special], каб бегчы;Manten Controls_SolverGun_Special] para correr
+Hint_Use;Нажмите [Controls_SolverGun_Use], чтобы взаимодействовать;Press [Controls_SolverGun_Use], to interact;DE NOT TRANSLATED;Націсніце [Controls_SolverGun_Use], каб ўзаемадзейнічаць;Presiona [Controls_SolverGun_Use] para interactuar
+Hint_SolverHand;Нажмите [Controls_SolverGun_Use], чтобы подобрать;Press [Controls_SolverGun_Use], to pick up;DE NOT TRANSLATED;Націсніце [Controls_SolverGun_Use], каб падабраць;Presiona [Controls_SolverGun_Use] para agarrarlo
+Hint_FizzlerFieldTitle;Это поле анти-экспроприации;This is Fizzler Field;DE NOT TRANSLATED;Гэтае поле анты-экспрапрыяцыі;Esto es un campo de efervescencia
+Hint_FizzlerFieldDesc;Уничтожает любые объекты & связь Вычислителя/nВам не навредит.;Destroys objects & Solver's connection/n Not gonna hurt you.;DE NOT TRANSLATED;Знішчае любыя аб'екты і сувязь Вылічальніка/nВам не нашкодзіць.;Destruir objetos y conexiónes del Solver/n no te hara daño
+Hint_LaserFieldTitle;Это лазерное поле;This is Laser Field;DE NOT TRANSLATED;Гэта лазернае поле;Esto es un recinto de laseres
+Hint_LaserFieldDesc;Не уничтожает любые объекты. Но не портит связь Вычислителя/nА также испепилит любую сущность. Даже вас :);Doesn't destroys objects. But not a Solver connection/n Also destroys any entity. You as well :);DE NOT TRANSLATED;Не знішчае любыя аб'екты. Але не псуе сувязь Вылічальніка/nA таксама спапяліць любую сутнасць. Нават вас :);No destruye objetos. Pero no una conexión del Solver/n,este destruye entidades, incluyendote :)
+Hint_TutorialTestTitle;Ваша первая задача;Your first task;DE NOT TRANSLATED;Ваша першая задача;Tu primera tarea
+Hint_TutorialTestDesc;Попробуй решить эту головоломку./nЕсли вы решите эту задачу, мы полагаем, мы можем доверить вам прохождение последующих испытательных камер.;Try to solve this puzzle./nIf you will succeed on this task, we guess we can trust you to solve next test chambers.;DE NOT TRANSLATED;Паспрабуй вырашыць гэтую галаваломку./nКалі вы вырашыце гэтую задачу, мы мяркуем, мы можам даверыць вам праходжанне наступных выпрабавальных камер.;Trata de resolver este puzzle/n Si logras completar esta tarea, suponemos que podras resolver las siguientes pruebas
+Hint_Target;Здесь может пригодиться корректирующий режим./nЗажми [Controls_SolverGun_Special] и увидишь точку падения объекта.;Corrective mode could be useful there./nHold [Controls_SolverGun_Special] and you will see where object will fall.;DE NOT TRANSLATED;Тут можа спатрэбіцца які карэктуе рэжым./nЗацісні [Controls_SolverGun_Special] і ўбачыш кропку падзення аб'екта.;El modo de correción puede ser util aquí/n presiona [Controls_SolverGun_Special] para poder ver donde caera el objeto
+Hint_Callbackping;Нажмите [Controls_SolverGun_CallbackPing], чтобы вызвать обратную связь;Press [Controls_SolverGun_CallbackPing], to Callback Ping objects;DE NOT TRANSLATED;Тут можа спатрэбіцца які карэктуе рэжым./nЗацісні [Controls_SolverGun_Special] і ўбачыш кропку падзення аб'екта.;Presiona [Controls_SolverGun_CallbackPing] para atraer el objeto hacia ti
+
+
+
+
+
+// -===- Загрузочный экран -===- //
+
+LS_Hint1;Сверх-Вычислитель - Не игрушка.;Absolute Solver - Is not a toy.;DE NOT TRANSLATED;Звыш-Вылічальнік - Ці не цацка.;El Absolute Solver no es un juguete
+LS_Hint2;Кубик слишком резкий? Лазерный кубик тяжело навести? Используйте корректирующий режим.;Cube moving too fast? Laser cube is hard aim? Use correction mode.;DE NOT TRANSLATED;Кубік занадта рэзкі? Лазерны кубік цяжка навесці? Выкарыстоўвайце які карэктуе рэжым.;El cubo va muy rapido? te cuesta apuntar el cubo laser? usa el modo correción
+LS_Hint3;Нужно вспомнить где находятся важные объекты? Используйте обратную связь.;Need a reminder where the useful objects? Use the CallBack Ping.;DE NOT TRANSLATED;Трэба ўспомніць, дзе знаходзяцца важныя аб'екты? Выкарыстоўвайце зваротную сувязь.;Necesitas recordar donde estan los objetos utiles? utiliza el Callback Ping
+LS_Hint4;Ломаешь физическую реальность под себя? Почему-бы и нет!;Bending reality for yourself? Why not!;DE NOT TRANSLATED;Ламаеш фізічную рэальнасць пад сябе? Чаму-бы і не!;Modificar la realidad? Porque no!
+LS_Hint5;Слишком много тяжёлых испытательных камер? Это цель твоего существования, Кристел.;Too much hard test chambers? It's your point of existence, Krystel.;DE NOT TRANSLATED;Занадта шмат цяжкіх выпрабавальных камер? Гэта мэта твайго існавання, Крыстэл.;Son demasiadas pruebas? es la razon de porque estas aqui, Krystel
+LS_Hint6;Конец близок? Да! Но не для науки.;The end is near? Yes! But not for science.;DE NOT TRANSLATED;Канец блізкі? Так! Але не для навукі.;El final esta cerca? Si!, pero no para la ciencia
+LS_Hint7;Готовы-ли вы на всё, ради науки? Нет? Пройдите в разборочный аппарат.;Are you ready at everything, for science? No? Get in reassembly machine.;DE NOT TRANSLATED;Ці гатовыя вы на ўсё, дзеля навукі? Не? Прайдзіце ў разборачны апарат.;Estas lista para todo, pero para la ciencia? no?, entra a la camara de remontaje
+LS_Hint8;Не стоит прыгать в нейротоксин.;You don't wanna jump in neurotoxin;DE NOT TRANSLATED;Не варта скакаць у нейратоксин.;Tu no quieres saltar en neurotoxinas 
+LS_Hint9;Ваше устройство сверх-вычислителя экспоненциального конца начало греться и издавать странные звуки? Бросайте и бегите. В ином случае, смиритесь со своей участью.;Your solver device of absolute fabric start to heat and make strange sounds? Drop and run away. Either, resign yourself to your fate.;DE NOT TRANSLATED;Ваша прылада звыш-вылічальніка экспанентнага канца пачало грэцца і выдаваць дзіўныя гукі? Кідайце і бяжыце. У іншым выпадку, змірыцеся са сваёй доляй.;Tu absolute solver empieza a hacer ruidos extraños y a sobrecalentarse? tiralo al suelo y corre!, o si quieres, resignate a tu destino
+LS_Hint10;Помните. Наука нуждается в вас настолько-же - Насколько вы нуждаетесь в ней.;Remember. Science needs you as much - As you need it.;DE NOT TRANSLATED;Памятайце. Навука мае патрэбу ў вас настолькі-ж - Наколькі вы маеце патрэбу ў ёй.;La ciencia te necesita mucho, y tu a ella
+LS_Hint11;Тортик - это ложь!;The cake a lie!;DE NOT TRANSLATED;Торцік - гэта хлусня!;El pastel es una mentira!
+LS_Hint12;Абсолют - Это наука !;Absolute - Is Science !;DE NOT TRANSLATED;Абсалют - гэта навука!;Absolutamente, es ciencia!
+LS_Hint13;Пропал курсор? Используйте клавишу Специального Режима;Cursor disappeared? Use Special Function Button.;DE NOT TRANSLATED;Прапаў курсор? Выкарыстоўвайце клавішу Спецыяльнага Рэжыму;El cursor desaparecio? usa la tecla de funcion especial
+LS_Hint14;На вас напало непонятное чудовище похожее на улучшенного дрона рабочего? Сочувствую.;You've got attacked by some monster looking like upgraded Worker Drone? Good luck.;DE NOT TRANSLATED;На вас напала незразумелая пачвара падобная на палепшанага робата са сваёй нагі працоўнага? Спачуваю.;Te ataco un Worker Drone con aspecto de haber sido modificado?, Buena suerte!
+LS_Hint15;Portalo: De Solverio;Portalo: De Solverio;Portalo: De Solverio;Portalo: De Solverio;Portalo: De Solverio
+LS_Hint16;Чтобы прыгать, нажмите пробел.;Press [Space] to jump;DE NOT TRANSLATED;Каб скакаць, націсніце прабел;Presiona [Space] para saltar
+AltB-LS_Hint16;Чтобы прыгать, нажмите пробел. Ну или вашу новую привязанную клавишу если вы такой умный.;Press [Space] to jump. Or your brand-new binded button if you're that smartass.;DE NOT TRANSLATED;Каб скакаць, націсніце прабел. Ну ці вашу новую прывязаную клавішу калі вы такі разумны.;Presiona [Space] para saltar, o con tu nuevo boton designado si eres tan listo
+NoB-LS_Hint16;Вам что, прыгать надоело?;Did you get tired of jumping?;DE NOT TRANSLATED;Вам што, скакаць надаела?;Ya te cansaste de tanto saltar?
+LS_Hint17;Не нравится как выглядит ваш вычислитель? Измените цвет в настройках "Кастомизации"!;You don't like your Solver color? Change it in the "Customization" settings!;DE NOT TRANSLATED;Не падабаецца як выглядае ваш вылічальнік? Зменіце колер у наладах "Кастамізацыі"!;No te gusta el color de tu Solver?, Cambialo en la pestaña de ajustes en "Personalización"!
+LS_Hint18;Слишком тёмно? Нажмите [F] чтобы включить фонарик;Can't see anything? Use [F] to use a flashlight;DE NOT TRANSLATED;Слішком цёмна? Націсніце [F] каб выкарыстоўваць ліхтарык;Presiona [F] para usar la linterna
+LS_Chapter;Глава;Chapter;DE NOT TRANSLATED;Глава;Capitulo
+LS_Loading;Загрузка;Loading;DE NOT TRANSLATED;Загрузка;Cargando
+
+
+
+
+
+// --====-- Достижения --====-- //
+
+T_TutorialTitle;Калибровка завершена !;Calibration complete !;DE NOT TRANSLATED;Каліброўка завершана!;Calibración completa!
+T_TutorialDesc;Пройдите туториал;Complete the tutorial.;DE NOT TRANSLATED;Прайдзіце тутарыял;Completa el tutorial
+T_SolverHandTitle;Абсолютно новая эра решений.;Absolutely new era of solving.;DE NOT TRANSLATED;Абсалютна новая эра рашэнняў.;Una nueva soluciones era
+T_SolverHandDesc;Получите ПУМРСВ v.2.0;Gain ASHFRMD v.2.0;DE NOT TRANSLATED;Атрымайце ППМРЗВ v.2.0;Gana el DPMJRAS
+T_AlphaFinishTitle;Да мы только начали;We're just getting started.;DE NOT TRANSLATED;Мы толькі пачалі;Apenas estamos empezando.
+T_AlphaFinishDesc;Пройдите Portal: Solver [Alpha];Complete Portal: Solver [Alpha];DE NOT TRANSLATED;Прайдзіце Portal: Solver [Alpha];Portal: Solver [Alpha]
+GJ_Login;Войти;Log In;DE NOT TRANSLATED;Вайсці;Ingresando
+GJ_LoginEX;Логин GameJolt...;Your gamejolt login...;DE NOT TRANSLATED;Логін GameJolt...;Ingresando a gamejolt...
+GJ_TokenEX;Игровой токен GameJolt...;Your game token...;DE NOT TRANSLATED;Твой токен гульні...;Tu ficha del juego...
+GJ_Messagetosubject;Ваша жертва науке не должна быть забыта!;Your sacrifices for science shall not be forgotten!;DE NOT TRANSLATED;Ваша ахвяра навуцы не павінна быць забытая!;Tus sacrificios para la ciencia no seran olvidados!
+GJ_Logout;Выйти;Log Out;DE NOT TRANSLATED;Выйсці;Saliendo
+GJ_Cancel;Отмена;Cancel;DE NOT TRANSLATED;Адмена;Cancelar
+GJ_Description;Описание:;About:;DE NOT TRANSLATED;Sobre
+GJ_LogoutTitle;GameJolt | Выйти;GameJolt | Logout;DE NOT TRANSLATED;GameJolt | Выйсці;cerrar sesión
+GJ_LogoutDescription;Вы уверены ?;Are you sure ?;DE NOT TRANSLATED;Вы ўпэўненыя?;Estas seguro?
+
+
+
+
+
+// -====- Надписи в игре -====- //
+
+ScreenB_Alpha;Альфа-версия;Alpha;DE NOT TRANSLATED;Альфа-версія;Alpha
+ScreenB_StoryMode;Сюжетный режим;Story mode;DE NOT TRANSLATED;Сюжэтны рэжым;Modo historia
+ScreenB_CoopMode;Совместный режим;Cooperative;DE NOT TRANSLATED;Сумесны рэжым;Cooperativo
+ScreenB_CustomMode;Пользовательский режим;Custom mode;DE NOT TRANSLATED;Карыстацкі рэжым;Modo customizado
+ScreenB_tutorial;Туториал;Tutorial;DE NOT TRANSLATED;Тутарыял;Tutorial
+ScreenB_tutorialdesc;Обучение;Learning things;DE NOT TRANSLATED;Навучанне;Elementos de aprendizaje
+ScreenB_alp1;Вводный тест;Beginner test;DE NOT TRANSLATED;Уступны тэст;Prueba de principiante
+ScreenB_alp1desc;Добро пожаловать!;Welcome !;DE NOT TRANSLATED;Вітаем!;Bienvenido !
+ScreenB_alp2;Новая эра;New era;DE NOT TRANSLATED;Новая эра;Nueva era
+ScreenB_alp2desc;Решай как никогда ранее;Solve like never before;DE NOT TRANSLATED;Вырашай як ніколі раней;Resuelve como nunca antes
+ScreenB_alp3;Солвер кнопки;Solver buttons;DE NOT TRANSLATED;Солвер кнопкі;Botones del Solver
+ScreenB_alp3desc;Кнопочки! Бип-буп;Buttons! Beep-boop;DE NOT TRANSLATED;Кнопачкі!;Botones!, Bip-Bop
+ScreenB_alp4;Обратная связь;Callback Ping;DE NOT TRANSLATED;Зваротная сувязь;Callback Ping
+ScreenB_alp4desc;Это знакомо, или нет?;This is familiar, or not?;DE NOT TRANSLATED;Гэта знаёма, ці не?;Esto es familiar?
+ScreenB_alp5;Размышления;Thinking time;DE NOT TRANSLATED;Разважанні;Hora de pensar
+ScreenB_alp5desc;. . .;. . .;DE NOT TRANSLATED;. . .;. . .
+ScreenB_alp6;Выше, выше!;Up, up!;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+ScreenB_alp6desc;Готов полетать?;Ready to fly?;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+
+
+
+
+
+// -=- Особые Благодарности -=- //
+
+Credits_3ddesigner;3D Дизайнер;3D Designer;DE NOT TRANSLATED;3D дызайнер;Diseñador 3D
+Credits_vfxdesigner;VFX Дизайнер;VFX Designer;DE NOT TRANSLATED;VFX дызайнер;Diseñador VFX
+Credits_founder;Основатель проекта;Project Founder;DE NOT TRANSLATED;Заснавальнік праекту;Fundador del proyecto
+Credits_cofounder;Со-Основатель;Co-Founder;DE NOT TRANSLATED;Са-Заснавальнік праекту;Co-fundador
+Credits_musiccreator;Композитор;Composer;DE NOT TRANSLATED;Кампазітар;Compositor
+Credits_lvldesigner;Level Дизайнер;LvL Designer;DE NOT TRANSLATED;Level дызайнер;Diseñador de niveles
+Credits_programmer;Программист;Programmer;DE NOT TRANSLATED;Праграміст;Programador
+Credits_tester;Тестировщик;Tester;DE NOT TRANSLATED;Бэта-тест;Tester
+Credits_2ddesigner;2D Дизайнер;2D Designer;DE NOT TRANSLATED;2D дызайнер;Diseñador 2D
+Credits_mediacreator;Медиа-Личность;Media-Creator;DE NOT TRANSLATED;SMM-Асоба;Creador multimedia
+Credits_roottool;DevOps & Основатель проекта, делает большую часть работы под капотом игры.;Main programmer in the project, working with BackEnd mostly, but also made alot of features in Froend (Functions, shaders, easy-of-use)./n/nIdea & Foundation of "Portal: Solver"/nMain Programmer;DE NOT TRANSLATED;Асноўны праграміст у праекце, у асноўным займаецца BackEnd'ам, але таксама ўнёс вялікі ўклад на FrontEnd (Функцыі, шэйдары, выгоды)./n/nПрыдумаў і заснаваў "Portal: Solver"/nЗ'яўляецца асноўным праграмістам.;Programador principal en el proyecto, trabajando principalmente con BackEnd, pero también creo muchas funciones en Froend (Funciones, shaders, facilidad de uso). /n/nIdea y Fundación de "Portal: Solver" Programador Principal
+Credits_at0m;FrontOps, Team-Lead проекта,/nделает большую часть frontend работы.;Was 3D Animator in the project at first, but then become Team-Lead./n/n/nCo-Founder of "Portal: Solver"/nReponsible for team progress, community and etc.;DE NOT TRANSLATED;Першапачаткова быў у праекце як 3D Аніматар, але ў далейшым стаў/nТым-Лідам./n/nСа-Аснавальнік "Portal: Solver"/nАдказвае за прагрэс каманды, кам'юніці праекта і г.д.;Al principio solo era un modelador 3D, pero luego se convirtio en lider del equipo. /n/n/nCo-Fundador de "Portal:Solver"/nResponsable del equipo de desarrollo, comunidad y etc
+Credits_vlad;3D Дизайнер проекта,/nБлагодарности за выполнение большой части в проекте !;Joined team in November 2024 as 3D Designer helper, but then became main 3D Designer./n/n/nCreated most 3D Models./nMain 3D Designer;DE NOT TRANSLATED;Прыйшоў у каманду ў Лістападзе 2024 як другасны 3D Дызайнер, пазней стаў асноўным 3D Дызайнерам./n/n/nСтварыў большасць 3D Мадэляў./nЗ'яўляецца галоўны 3D Дызайнерам;Se unio en noviembre de 2024 como ayudante de diseñador 3D, pero se convirtio en el modelador 3D principal. /n/n/nCreo gran parte de los modelos 3D./nPrincipal modelador 3D
+Credits_dylan85;Относительно новичок в команде, пришёл в Апреле 2025 как Композитор./nТакже занимается некоторым SFX в игре./n/nОтвечает за OST и SFX (временами) в проекте/nЯвляется композитором музыки;Mostly newbie in the team, joined in April 2025 as Composer./nAlso makes some SFX in the game./n/nResponsible for OST and SFX (sometimes) in project/nMusic Composer.;DE NOT TRANSLATED;Адносна пачатковец у камандзе, прыйшоў у Красавіку 2025 як Кампазітар./nТаксама займаецца некаторым SFX у гульні./n/nАдказвае за OST і SFX (часам) у праекце/nЗ'яўляецца кампазітарам музыкі;Principalmente novato en el equipo, se unió en abril de 2025 como Compositor. También hace algunos efectos de sonido en el juego./n/nResponsable de la banda sonora y efectos de sonido (a veces) en el proyecto/nCompositor de la banda sonora
+Credits_mvk;Написал композиции для Portal: Solver Demo, не принимал большое участие в создании Альфы, но сделал перевод игры на Немецкий язык./n/n/nЯвляется композитором музыки;Made music for Portal: Solver Demo, but didn't take big part in Alpha development, also made German translation./n/n/n/nMusic Composer.;DE NOT TRANSLATED;Напісаў кампазіцыі для Portal: Solver Demo, не прымаў вялікі ўдзел у стварэнні Альфы, але зрабіў пераклад ігры на Нямецкую мову./n/n/nЗ'яўляецца кампазітарам музыкі;Hizo música para la demo de Portal:Solver, pero no participó mucho para la Alpha, también hizo la traducción al alemán/n/n/n/nCompositor de la banda sonora
+Credits_aehnix;Участвовал в проекте долгое время, был Менеджером & VFX Дизайнером проекта./nВнёс большой вклад в развитие проекта./n/n/nПокинул проект по личным причинам с составом команды.;Taken part in the project for awhile, he was a Manager & VFX Designer of project./nMade alot of work for a project./n/n/n/nLeft project because of problems with team.;DE NOT TRANSLATED;Удзельнічаў у праекце доўгі час, быў Мэнэджарам & VFX Дызайнерам праекта./nУнёс вялікі ўклад у развіццё праекта./n/n/nПакінуў праект па асабістых прычынах са складам каманды.;Participó en el proyecto durante un tiempo, fue Gerente y Diseñador de VFX del proyecto. Hizo mucho trabajo para el proyecto. /n/n/nDejé el proyecto debido a problemas con el equipo.
+Credits_bntr58;Участвовал в проекте довольно продолжительное время./nСделал вклады работы в разные отрасли проекта, от уровней до концептов дизайнов./n/nПокинул проект по причинам команды;Taken part in the project for awhile./nDid work in different parts of project, from levels to concept designs./n/n/n/nLeft project because of team reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце даволі працяглы час./nЗрабіў уклады працы ў розныя галіны праекта, ад узроўняў да канцэптаў дызайнаў./n/nПакінуў праект па прычынах каманды;He participado en el proyecto durante un tiempo. /nTrabajé en diferentes partes del proyecto, desde niveles hasta diseños conceptuales. /n/n/nDejé el proyecto por razones del equipo.
+Credits_bubble;Участвовал в проекте какое-то время, создал первую полноценную модель Solver Hand'а по концепту, сделал большинство первых моделей и внёс большой вклад в демо./n/nПокинул проект по личным причинам;Taken part in the project for awhile, created first full model of Solver Hand from concept, made alot of frist models and did alot of work in demo./n/n/nLeft project for personal reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце нейкі час, стварыў першую паўнавартасную мадэль Solver Hand'а па канцэпце, зрабіў большасць першых мадэляў і ўнёс вялікі фундуш у дэма.;He participado en el proyecto durante un tiempo, creé el primer modelo completo de la Solver Hand a partir del concepto, hice muchos modelos iniciales y trabajé mucho en la demostración. /n/nDejé el proyecto por razones personales.
+Credits_yorsoven4ik;Участвовал в проекте какое-то время, не особо много чего сделал. В пределах своих возможностях./n/n/n/nПокинул проект из-за выгорания;Taken part in the project for awhile, not did alot. But what he could./n/n/n/n/nLeft project because of burn out.;DE NOT TRANSLATED;Удзельнічаў у праекце нейкі час, не надта шмат чаго зрабіў. У межах сваіх магчымасцях./n/n/n/nПакінуў праект з-за выгарання;Fue parte del proyecto durante un momento, no hizo mucho, pero aportó lo suyo. lo dejó por agotamiento
+Credits_lolpazis;Участвовал в проекте как 3D Дизайнер непродолжительное время./n/n/n/n/nПокинул проект по личным причинам;Taken part in the project as 3D Designer for awhile./n/n/n/n/nLeft project for personal reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце як 3D Дызайнер непрацяглы час./n/n/n/n/nПакінуў праект па асабістых прычынах;Fue parte del equipo como diseñador 3D por un tiempo./n/n/n/n/nDejó el proyecto por razones personales
+Credits_mashinist;Участвовал в проекте не долгое время./nПропал на долгое время и не отвечал по проекту, долгое время игнорируя./n/n/n/nПокинул проект по причинам команды;Taken part in the project for awhile./nDisappeared for alot of time and didn't answered about project, mostly just ignoring./n/n/n/nLeft project because of team reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце не доўгі час./nЗнік на доўгі час і не адказваў па праекце, доўгі час ігнаруючы./n/n/n/nПакінуў праект па прычынах каманды;Ha participado en el proyecto durante un tiempo. /n Desapareció por mucho tiempo y no respondió sobre el proyecto, principalmente ignorando. /n/nDejo el proyecto por razones del equipo.
+Credits_thestad1;Участвовал в проекте не долгое время./nНе проявлял большого интереса к проекту и халтурил/n/n/n/nПокинул проект по причинам команды;Taken part in the project for awhile./nBut wasn't interested in the project and was slacking off/n/n/n/nLeft team because of team reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце не доўгі час./nАле не праяўляў вялікай цікавасці да праекту і халтурыл/n/n/n/nПакінуў праект па прычынах каманды;Fue parte del proyecto durante un tiempo./n pero no estaba interesado en el juego y estaba procrastinando /n/n/n/nDejó el proyecto por razones del equipo
+Credits_grendofek;Участвовал в проекте непродолжительное время./nСделал пару уровней, но начал игнорировать при просьб в правках./n/n/nПокинул проект по причинам команды;Taken part in the project for awhile./nMade few levels, but start ignoring request to edit./n/n/n/nLeft team because of team reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце непрацяглы час./nЗрабіў пару ўзроўняў, але пачаў ігнараваць пры просьбах у праўках./n/n/n/nПакінуў праект з прычын каманды;Fue parte del equipo durante un tiempo./n, hizo un par de niveles, pero se negó a escuchar recomendaciones para editarlos./n/n/n/nDejó el equipo por razones de
+Credits_levonze;Участвовал в проекте непродолжительное время./nУчаствовал как программист BluePrint, но начал лезть во все отрасли, перебивать инфраструктуру и мешать команде./n/nПокинул проект по причинам команды;Taken part in the project for awhile./nWas BluePrint Programmer, but start getting into every part of work and ruin infrastructure and mess with team./n/n/nLeft team because of team reasons.;DE NOT TRANSLATED;Удзельнічаў у праекце непрацяглы час./nУдзельнічаў як праграміст BluePrint, але пачаў лезці ва ўсе галіны, перабіваць інфраструктуру і перашкаджаць камандзе./n/n/nПакінуў праект з прычын каманды;Fue parte del equipo durante un tiempo. Era un programador que planificó la programación, pero empezó a meterse en cada parte del trabajo, arruinó la infraestructura y causó problemas con el equipo. /nDejó el equipo por razones del equipo
+Credits_ann;Участвовала в проекте какое-то время./nУспела сделать концепт арт и пару артов./nНо игнорировала задачи долгое время и халтурила./n/n/nПокинула проект по причинам команды;Taken part in the project for awhile./nMade some concept arts and some arts./nBut start ignoring tasks for along time and start slackiong off./n/n/nLeft team because of team reasons.;DE NOT TRANSLATED;Удзельнічала ў праекце нейкі час./nПаспела зрабіць канцэпт арт і пару артаў./nАле ігнаравала задачы доўгі час і халтурыла./n/n/nПакінула праект з прычын каманды;Fue parte del equipo durante un tiempo. /nHizo algunos artes conceptuales y algunos dibujos./n Pero empezo a ignorar las tareas durante mucho tiempo y a procrastinar. /n/nDejó el equipo por razones del equipo
+Credits_ninthebasin;Участвовал в проекте непродолжительное время./nПокинул проект самостоятельно.;Taken part in the project for awhile./nLeft by himself.;DE NOT TRANSLATED;Удзельнічаў у праекце непрацяглы час./nПакінуў праект самастойна.;Fue parte del equipo durante un tiempo./nDejó el proyecto por si mismo
+Credits_unity;Помог в создании трейлера к релизу Демо;Helped creating trailer for Demo release;DE NOT TRANSLATED;Дапамог зробіць трэйлер да реліза дэма;Ayudo creando el tráiler para el lanzamiento de la demo
+Credits_mdpka;Предоставил свой трек для трейлера к релизу Демо/nТакже помог с синтезаторами для OST, крутой чувак;Granted music for Demo release trailer/nAlso helped with synthesizer for OST, cool guy;DE NOT TRANSLATED;Даў свой трэк для трэйлера да рэлізу Дэма/nТаксама дапамог з сінтэзатарамі для OST, круты чувак;Proporcionó música para el tráiler de lanzamiento de la demo/nTambién ayudó con el sintetizador para la banda sonora, buen tipo
+Credits_maratblinov;Сделал полный перевод игры на Белорусский язык;Made full translation for game on Belorussian;DE NOT TRANSLATED;Зрабіў поўны пераклад на Беларускую мову :3;Hizo la traducción completa del juego al Beloruso
+Credits_r144;Помог в изучении системы порталов из вне./nПредоставив одну из рабочих версий Порталов;Helped in Portals system development./nBy giving one of working Portal system for research.;DE NOT TRANSLATED;Дапамог у вывучэнні сістэмы парталаў з па-за./nПрадаставіўшы адну з працоўных версій Парталаў;Ayudé en el desarrollo del sistema de Portales. Al proporcionar uno de los sistemas de Portal en funcionamiento para la investigación
+Credits_juancartoons;Сделал перевод игры на Испанский язык;Made full translation for game on Spanish;DE NOT TRANSLATED;Зрабіў поуны пераклад гульні на Іспанскую мову :3;Hizo la traducción completa del juego al español
+Credits_eboyplays;Внес вклад в развитие популярности игры./n(Зарубежная медиа-личность);Did a part for our game popularity.;DE NOT TRANSLATED;Унёс уклад у развіццё папулярнасці гульні./n(Замежная SMM-асоба);Hizo publicidad al juego en su canal de Youtube
+Credits_chumnoyxd;Внёс большой вклад в развитие популярности игры./nА также, сделал качественный обзор на наш проект;Did alot of impact for our game popularity./nAlso, made review on our project/n(RU Media-Creator);DE NOT TRANSLATED;Унёс вялікі ўклад у развіццё папулярнасці гульні. А таксама, зрабіў якасны агляд на наш праект;Hizo mucho impacto en la popularidad de nuestro juego. También, hizo una reseña sobre nuestro proyecto/n(Creador de Medios RU)
+Credits_hisonka;Внёс особенно большой вклад в развитие популярности игры./nВозможно, без него, вы-бы о нас и не узнали.;Did especially alot impact for our game popularity./nPerhaps, you wouldn't even know us without him./n(RU Media-Creator);DE NOT TRANSLATED;Унёс асабліва вялікі фундуш у развіццё папулярнасці гульні. Магчыма, без яго, вы-бы пра нас і не пазналі.;Tuvo mucho impacto en la popularidad de nuestro juego /nQuizás, ni siquiera nos conocerías sin él. /n(Creador de Medios RU)
+
+
+//---=====--- Редактор ---=====---//
+
+Editor_Edit;Редактировать;Edit;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Play;Играть;Play;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Desc;Введите описание...;Description...;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Author;Автор уровня...;Author...;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_LevelName;Название уровня...;Chamber name...;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Load;Загрузить;Load;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Create;Создать уровень;Create chamber;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_CreateLevel;Создать уровень;Create level;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+Editor_Open;Открыть уровень;Open level;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_File;Файл;File;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_New;Новое;New;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_Open;Открыть;Open;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_Save;Сохранить;Save;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_SaveAs;Сохранить как;Save as;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_Build;Собрать;Build;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIE_Quit;Выход;Quit;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIEC_Angle;Угол;Angle;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIEC_State;Состояние;State;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIEC_Color;Цвет;Color;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIEC_Type;Тип;Type;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+UIEC_Time;Время;Time;DE NOT TRANSLATED;BE NOT TRANSLATED;ES NOT TRANSLATED
+
+
+// ---===--- Прочее ---===--- //
+
+alpha_wipui;W.I.P.;W.I.P.;W.I.P.;W.I.P.;W.I.P.
+
+
+// ---====================--- //

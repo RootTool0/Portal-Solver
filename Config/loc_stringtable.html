@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal: Solver Tools | loc_stringtable.csv</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #fafafa; }
+        .actions { margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+        button { padding: 10px 15px; font-weight: bold; cursor: pointer; border: 1px solid #ccc; background: #fff; }
+        button:hover { background: #eee; }
+        #btnSave { background: #4CAF50; color: white; border: none; }
+        #btnSave:hover { background: #45a049; }
+        
+        table { border-collapse: collapse; width: 100%; background: white; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #f2f2f2; font-weight: bold; position: relative; }
+        
+        /* Унифицированные кнопки для всех строк */
+        .nav-col { 
+            width: 120px; 
+            text-align: center; 
+            background: #f9f9f9; 
+            white-space: nowrap;
+        }
+        .btn-nav { 
+            padding: 2px 8px; 
+            font-size: 14px; 
+            margin: 0 2px;
+            background: #fff;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-nav:hover { 
+            background: #e0e0e0; 
+            transform: scale(1.05);
+        }
+        .btn-nav:active {
+            transform: scale(0.95);
+        }
+        .btn-delete { 
+            padding: 2px 8px; 
+            font-size: 14px; 
+            margin: 0 2px;
+            background: #e74c3c;
+            color: white;
+            border: 1px solid #c0392b;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-delete:hover { 
+            background: #c0392b;
+            transform: scale(1.05);
+        }
+        .btn-delete:active {
+            transform: scale(0.95);
+        }
+
+        input { 
+            width: 100%; 
+            box-sizing: border-box; 
+            padding: 6px; 
+            border: 1px solid #ccc; 
+            font-size: 14px; 
+            background: transparent; 
+        }
+        input:focus { border-color: #007BFF; outline: none; background: #fff; }
+        .key-cell input { font-weight: bold; }
+
+        /* Подсветка только ячейки */
+        td.has-untranslated { background-color: #ffe6e6 !important; }
+        td.has-untranslated input { background-color: #ffe6e6 !important; }
+        th.col-untranslated { background-color: #ffcccc !important; color: #a00; }
+        
+        /* Стили для строк-разделителей - теперь с теми же кнопками */
+        tr.divider-row td { background: #e8e8e8 !important; color: #666; font-style: italic; padding: 6px 8px; }
+        tr.divider-row input { 
+            background: transparent !important; 
+            border: none; 
+            color: #666; 
+            font-style: italic; 
+            font-weight: normal; 
+            cursor: default;
+        }
+        tr.divider-row input:focus { 
+            border: none; 
+            outline: none; 
+            background: transparent !important; 
+        }
+        tr.divider-row .nav-col { background: #e8e8e8 !important; }
+        /* У разделителей кнопки такие же, как у обычных строк, но чуть затемнены */
+        tr.divider-row .btn-nav { 
+            background: #d5d5d5;
+            border-color: #bbb;
+            opacity: 0.7;
+        }
+        tr.divider-row .btn-nav:hover { 
+            background: #c0c0c0;
+            opacity: 1;
+        }
+        tr.divider-row .btn-delete { 
+            background: #c0392b;
+            border-color: #a93226;
+        }
+        tr.divider-row .btn-delete:hover { 
+            background: #a93226;
+        }
+        
+        .divider-label { 
+            display: inline-block; 
+            background: #d5d5d5; 
+            padding: 0 6px; 
+            border-radius: 3px; 
+            font-size: 11px; 
+            color: #555;
+            margin-right: 4px;
+            font-weight: bold;
+        }
+
+        /* Анимация скролла */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <h2>Portal: Solver Tools | loc_stringtable.csv</h2>
+    
+    <div class="actions">
+        <button id="btnLink">🔗 Связать с loc.csv</button>
+        <button id="btnAddRow" style="display:none;">➕ Добавить строку</button>
+        <button id="btnAddDivider" style="display:none;">➕ Добавить разделитель</button>
+        <button id="btnSave" style="display:none;">💾 Сохранить</button>
+    </div>
+
+    <table id="translateTable" style="display: none;">
+        <thead><tr id="tableHeader"></tr></thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script>
+        let fileHandle;
+        let columnCount = 0;
+
+        const btnLink = document.getElementById('btnLink');
+        const btnSave = document.getElementById('btnSave');
+        const btnAddRow = document.getElementById('btnAddRow');
+        const btnAddDivider = document.getElementById('btnAddDivider');
+        const table = document.getElementById('translateTable');
+        const tableHeader = document.getElementById('tableHeader');
+        const tableBody = document.getElementById('tableBody');
+
+        // Связывание с файлом
+        btnLink.addEventListener('click', async () => {
+            try {
+                [fileHandle] = await window.showOpenFilePicker({
+                    suggestedName: 'loc.csv',
+                    types: [{ description: 'CSV File', accept: { 'text/csv': ['.csv'] } }]
+                });
+
+                await loadAndParseFile();
+
+                btnLink.style.display = 'none';
+                btnSave.style.display = 'inline-block';
+                btnAddRow.style.display = 'inline-block';
+                btnAddDivider.style.display = 'inline-block';
+                table.style.display = 'table';
+            } catch (err) {
+                if (err.name !== 'AbortError') alert('Ошибка: ' + err.message);
+            }
+        });
+
+        // Чтение и парсинг
+        async function loadAndParseFile() {
+			const file = await fileHandle.getFile();
+			const text = await file.text();
+			
+			tableHeader.innerHTML = '';
+			tableBody.innerHTML = '';
+
+			const lines = text.split('\n').map(line => line.trimEnd());
+			
+			while (lines.length > 0 && lines[lines.length - 1] === '') {
+				lines.pop();
+			}
+			
+			if (lines.length === 0) return;
+
+			// Получаем заголовки (языки)
+			const headers = lines[0].split(';');
+			columnCount = headers.length;
+
+			// Создаём заголовок таблицы
+			const thNav = document.createElement('th');
+			thNav.textContent = 'Управление';
+			thNav.style.width = '120px';
+			tableHeader.appendChild(thNav);
+
+			headers.forEach(header => {
+				const th = document.createElement('th');
+				th.textContent = header;
+				tableHeader.appendChild(th);
+			});
+
+			// Парсим данные и добавляем недостающие переводы
+			for (let i = 1; i < lines.length; i++) {
+				const line = lines[i];
+				
+				if (line.startsWith('//')) {
+					createDividerRow(line);
+				} else if (line.trim() !== '') {
+					const cells = line.split(';');
+					
+					// Дополняем массив до нужной длины
+					while (cells.length < columnCount) {
+						const langIndex = cells.length;
+						// Получаем название языка из заголовка
+						const langName = headers[langIndex] || `Column${langIndex + 1}`;
+						cells.push(`${langName.toUpperCase()} NOT TRANSLATED`);
+					}
+					
+					createRow(cells);
+				}
+			}
+
+			checkUntranslatedCells();
+		}
+
+        // Создание унифицированных кнопок для всех строк
+        function createNavButtons(row, isDivider = false) {
+            const btnUp = document.createElement('button');
+            btnUp.textContent = '▲';
+            btnUp.classList.add('btn-nav');
+            btnUp.title = 'Переместить вверх';
+            btnUp.addEventListener('click', (e) => {
+                e.stopPropagation();
+                moveRow(row, 'up');
+            });
+
+            const btnDown = document.createElement('button');
+            btnDown.textContent = '▼';
+            btnDown.classList.add('btn-nav');
+            btnDown.title = 'Переместить вниз';
+            btnDown.addEventListener('click', (e) => {
+                e.stopPropagation();
+                moveRow(row, 'down');
+            });
+            
+            const btnDelete = document.createElement('button');
+            btnDelete.textContent = '✕';
+            btnDelete.classList.add('btn-delete');
+            btnDelete.title = 'Удалить строку';
+            btnDelete.addEventListener('click', (e) => {
+                e.stopPropagation();
+				row.remove();
+				checkUntranslatedCells();
+            });
+
+            return { btnUp, btnDown, btnDelete };
+        }
+
+        // Создание строки-разделителя с унифицированными кнопками
+        function createDividerRow(commentText = '') {
+            const tr = document.createElement('tr');
+            tr.classList.add('divider-row');
+            
+            const tdNav = document.createElement('td');
+            tdNav.classList.add('nav-col');
+            
+            const { btnUp, btnDown, btnDelete } = createNavButtons(tr, true);
+            
+            tdNav.appendChild(btnUp);
+            tdNav.appendChild(btnDown);
+            tdNav.appendChild(btnDelete);
+            tr.appendChild(tdNav);
+
+            const cleanComment = commentText.replace(/^\/\/\s*/, '').trim();
+            
+            for (let i = 0; i < columnCount; i++) {
+                const td = document.createElement('td');
+                const input = document.createElement('input');
+                
+                if (i === 0) {
+                    input.value = cleanComment;
+                    input.placeholder = '// текст разделителя';
+                } else {
+                    input.value = '';
+                    input.disabled = true;
+                    input.style.opacity = '0.3';
+                }
+                
+                td.appendChild(input);
+                tr.appendChild(td);
+            }
+            
+            tableBody.appendChild(tr);
+            return tr;
+        }
+
+        // Отрисовка строки таблицы с унифицированными кнопками
+        function createRow(cellsArray = []) {
+            const tr = document.createElement('tr');
+            
+            const tdNav = document.createElement('td');
+            tdNav.classList.add('nav-col');
+            
+            const { btnUp, btnDown, btnDelete } = createNavButtons(tr, false);
+            
+            tdNav.appendChild(btnUp);
+            tdNav.appendChild(btnDown);
+            tdNav.appendChild(btnDelete);
+            tr.appendChild(tdNav);
+
+            for (let i = 0; i < columnCount; i++) {
+                const td = document.createElement('td');
+                const input = document.createElement('input');
+                input.value = cellsArray[i] || '';
+                
+                if (i === 0) td.classList.add('key-cell');
+                
+                input.addEventListener('input', () => {
+                    checkCellHighlight(td, input);
+                    checkUntranslatedCells();
+                });
+
+                td.appendChild(input);
+                tr.appendChild(td);
+                
+                checkCellHighlight(td, input);
+            }
+            
+            tableBody.appendChild(tr);
+            return tr;
+        }
+
+        // Подсветка отдельной ячейки
+        function checkCellHighlight(td, input) {
+            if (td.closest('tr').classList.contains('divider-row')) return;
+            
+            if (input.value.includes('NOT TRANSLATED')) {
+                td.classList.add('has-untranslated');
+            } else {
+                td.classList.remove('has-untranslated');
+            }
+        }
+
+        // Перемещение строки с плавным скроллом
+        function moveRow(row, direction) {
+            const targetRow = direction === 'up' 
+                ? row.previousElementSibling 
+                : row.nextElementSibling;
+                
+            if (!targetRow) return;
+            
+            if (direction === 'up') {
+                tableBody.insertBefore(row, targetRow);
+            } else {
+                tableBody.insertBefore(targetRow, row);
+            }
+            
+            setTimeout(() => {
+                row.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'center',
+                    inline: 'nearest'
+                });
+            }, 50);
+        }
+
+        // Сканирование всей таблицы для подсветки Шапки
+        function checkUntranslatedCells() {
+            const ths = tableHeader.querySelectorAll('th');
+            const rows = tableBody.querySelectorAll('tr');
+
+            for (let colIndex = 1; colIndex < ths.length; colIndex++) {
+                ths[colIndex].classList.remove('col-untranslated');
+            }
+
+            for (let i = 0; i < columnCount; i++) {
+                let colHasUntranslated = false;
+
+                rows.forEach(row => {
+                    if (row.classList.contains('divider-row')) return;
+                    
+                    const cells = row.querySelectorAll('td');
+                    const dataCell = cells[i + 1];
+                    if (dataCell && dataCell.classList.contains('has-untranslated')) {
+                        colHasUntranslated = true;
+                    }
+                });
+
+                if (colHasUntranslated) {
+                    ths[i + 1].classList.add('col-untranslated');
+                }
+            }
+        }
+
+        // Добавление обычной строки
+        btnAddRow.addEventListener('click', () => {
+            const newRow = createRow();
+            setTimeout(() => {
+                const rows = tableBody.querySelectorAll('tr');
+                if (rows.length > 0) {
+                    rows[rows.length - 1].scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'center' 
+                    });
+                }
+            }, 50);
+            checkUntranslatedCells();
+        });
+
+        // Добавление разделителя
+        btnAddDivider.addEventListener('click', () => {
+            createDividerRow('---=====--- Новый разделитель ---=====---');
+            setTimeout(() => {
+                const rows = tableBody.querySelectorAll('tr');
+                if (rows.length > 0) {
+                    rows[rows.length - 1].scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'center' 
+                    });
+                }
+            }, 50);
+            checkUntranslatedCells();
+        });
+
+        // Сохранение файла
+        btnSave.addEventListener('click', async () => {
+            if (!fileHandle) return;
+
+            const ths = Array.from(tableHeader.querySelectorAll('th')).slice(1);
+            const headers = ths.map(th => th.textContent);
+            let csvContent = headers.join(';') + '\n\n\n\n';
+
+            const rows = tableBody.querySelectorAll('tr');
+            rows.forEach(tr => {
+                const inputs = tr.querySelectorAll('input');
+                
+                if (tr.classList.contains('divider-row')) {
+					csvContent += '\n\n// '
+                    const comment = inputs[0] ? inputs[0].value.trim() : '';
+                    if (comment) {
+                        csvContent += comment;
+                    }
+					csvContent += '\n'
+                } else {
+                    const rowValues = Array.from(inputs).map(input => input.value.trim());
+                    if (rowValues.length > 0 && rowValues[0] !== '') {
+                        csvContent += rowValues.join(';') + '\n';
+                    }
+                }
+            });
+
+            try {
+                const writable = await fileHandle.createWritable();
+                await writable.write(csvContent);
+                await writable.close();
+                alert('loc.csv обновлен!');
+            } catch (err) {
+                alert('Ошибка сохранения: ' + err.message);
+            }
+        });
+    </script>
+</body>
+</html>

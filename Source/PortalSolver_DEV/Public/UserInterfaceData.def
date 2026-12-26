@@ -1,0 +1,56 @@
+﻿#define MENUS \
+    X(PS_Audio_Settings,         "MainMenu",      "BP_UI_Audio_Settings") \
+    X(PS_Confirm,                "MainMenu",      "BP_UI_Confirm") \
+    X(PS_Controls,               "MainMenu",      "BP_UI_Controls") \
+    X(PS_Customization,          "MainMenu",      "BP_UI_Customization") \
+    X(PS_Customization_AS,       "MainMenu",      "BP_UI_Customization_AS") \
+    X(PS_Customization_UI,       "MainMenu",      "BP_UI_Customization_UI") \
+    X(PS_Disclaimer,             "MainMenu",      "BP_UI_Disclaimer") \
+    X(PS_End_Title,              "MainMenu",      "BP_UI_End_Title") \
+    X(PS_ESC_Menu,               "ESCMenu",       "BP_UI_ESC_Menu") \
+    X(PS_Extras,                 "MainMenu",      "BP_UI_Extras") \
+    X(PS_GameJoltLogin,          "MainMenu",      "BP_UI_GameJoltLogin") \
+    X(PS_GameJoltLogOutConfirm,  "MainMenu",      "BP_UI_GameJoltLogOutConfirm") \
+    X(PS_GameJoltProfile,        "MainMenu",      "BP_UI_GameJoltProfile") \
+    X(PS_General_Settings,       "MainMenu",      "BP_UI_General_Settings") \
+    X(PS_Graphics_Settings,      "MainMenu",      "BP_UI_Graphics_Settings") \
+    X(PS_GraphicsUnsaveConfirm,  "MainMenu",      "BP_UI_GraphicsUnsaveConfirm") \
+    X(PS_Key_Settings,           "MainMenu",      "BP_UI_Key_Settings") \
+    X(PS_Key_Settings_Movement,  "MainMenu",      "BP_UI_Key_Settings_Movement") \
+    X(PS_Key_Settings_SolverGun, "MainMenu",      "BP_UI_Key_Settings_SolverGun") \
+    X(PS_Key_Settings_Another,   "MainMenu",      "BP_UI_Key_Settings_Another") \
+    X(PS_Language_Disclaimer,    "MainMenu",      "BP_UI_Language_Disclaimer") \
+    X(PS_MainMenu,               "MainMenu",      "BP_UI_MainMenu") \
+    X(PS_Singleplayer,           "MainMenu",      "BP_UI_Singleplayer") \
+    X(PS_Challenges,             "MainMenu",      "BP_UI_Challenges") \
+    X(PS_SpeedrunResult,         "Speedrun",      "BP_UI_SpeedrunResult") \
+    X(PS_Play,                   "MainMenu",      "BP_UI_Play") \
+    X(PS_LoadingScreen,          "LoadingScreen", "BP_UI_LoadingScreen") \
+    \
+    X(SE_Main,              "Editor/Standard", "BP_UI_SE_Main") \
+    X(SE_Load,              "Editor/Standard", "BP_UI_SE_Load") \
+    X(SE_Load_Card,         "Editor/Standard", "BP_UI_SE_Load_Card") \
+    X(SE_New,               "Editor/Standard", "BP_UI_SE_New") \
+    X(SE_UnsavedWarning,    "Editor/Standard", "BP_UI_SE_UnsavedWarning") \
+    X(SE_ESC_Menu_Play,     "Editor/Standard", "BP_UI_SE_ESC_Menu_Play") \
+    X(SE_ESC_Menu_Editor,   "Editor/Standard", "BP_UI_SE_ESC_Menu_Editor") \
+    X(SE_ESC_UnsaveWarning, "Editor/Standard", "BP_UI_SE_ESC_UnsaveWarning")
+
+#define WIDGETS \
+    X(PS_Fade,            "Fade",     "BP_UI_Fade") \
+    X(PS_GameJoltTrophie, "MainMenu", "BP_UI_GameJoltTrophie") \
+    X(PS_InGame,          "InGame",   "BP_UI_InGame") \
+    X(PS_Version,         "MainMenu", "BP_UI_Version") \
+    X(PS_SpeedrunTimer,   "Speedrun", "BP_UI_SpeedrunTimer") \
+    \
+    X(SE_LoadWidget,        "Editor/Standard", "BP_UI_SE_LoadWidget") \
+    X(SE_HUD,               "Editor/Standard", "BP_UI_SE_HUD") \
+    X(SE_SpawnWidget,       "Editor/Standard", "BP_UI_SE_SpawnWidget") \
+    X(SE_ContextMenu,       "Editor/Standard", "BP_UI_SE_ContextMenu") \
+    \
+    X(SE_ContextWidget_Angle,        "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_Angle") \
+    X(SE_ContextWidget_Bool,         "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_Bool") \
+    X(SE_ContextWidget_Color,        "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_Color") \
+    X(SE_ContextWidget_LaserColor,   "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_LaserColor") \
+    X(SE_ContextWidget_Timer,        "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_Timer") \
+    X(SE_ContextWidget_WallMaterial, "Editor/Standard/ContextWidgets", "BP_UI_SE_ContextWidget_WallMaterial")
